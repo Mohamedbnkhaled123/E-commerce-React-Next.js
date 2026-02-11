@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply scroll-smooth transition-all duration-300;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #430056;
+}
+
+/* Hide Next.js Dev Tools Button - Multiple Selectors for Maximum Coverage */
+#next-logo,
+[data-nextjs-dev-tools-button],
+[data-next-mark],
+button[data-nextjs-dev-tools-button],
+button[aria-label*="Next.js"],
+button[aria-label*="Dev Tools"],
+div[data-nextjs-toast-wrapper] {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
